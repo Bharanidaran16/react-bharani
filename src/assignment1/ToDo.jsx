@@ -1,6 +1,6 @@
 import { useSelector, useDispatch } from 'react-redux';
 import { useState } from 'react';
-import { addTodo, deleteTodo } from '../utils/todoSlice';
+import { addTodo, deleteTodo } from './todoSlice';
 
 const Todo = () => {
     const [text, setText] = useState('');

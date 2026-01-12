@@ -1,5 +1,5 @@
 import { configureStore } from '@reduxjs/toolkit'
-import todoReducer from './todoSlice';
+import todoReducer from '../assignment1/todoSlice';
 
 const appStore = configureStore({
     reducer: {
