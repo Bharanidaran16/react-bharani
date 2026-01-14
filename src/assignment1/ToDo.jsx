@@ -40,7 +40,9 @@ const Todo = () => {
                             return (
                                 <div key={todo.id}>
                                     <div style={{ margin: '10px', padding: '5px', border: '2px solid black', borderRadius: '20px', display: 'inline-block', width: '140px', position: 'relative' }}>{todo.text}</div>
-                                    <button onClick={() => handleTodoDelete(todo.id)}>Delete Todo</button>
+                                    <button onClick={() => handleTodoDelete(todo.id)}>
+                                        Delete Todo
+                                        </button>
                                 </div>
                             )
                         })
